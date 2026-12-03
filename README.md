@@ -1,22 +1,40 @@
-# ↔️ Week08 Bootcamp2019a Project: Server Side Palindrome Checker
+<img width="947" height="508" alt="image" src="https://github.com/user-attachments/assets/9094b02d-4953-44cb-957c-ade20de87f85" />
 
-### Goal: Create a simple web application that uses the fs and http modules to validate if a string is a palindrome server side.
 
-### How to submit your code for review:
+# Palindrome Checker
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+A simple, interactive web application that allows users to check whether a word or phrase is a palindrome. A palindrome is a sequence of characters that reads the same forward and backward.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## Live Demo
+
+[View Live Project](https://palindcheck.netlify.app)
+
+## Features
+
+- Enter a word or phrase to check if it is a palindrome.
+- Verify input with the click of a button.
+- Display verification results.
+- Simple and interactive user interface.
+- Mirror-inspired design reflecting the concept of palindromes.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Netlify
+
+## How It Works
+
+1. The user enters a word or phrase into the input field.
+2. The user clicks the **Verify Palindrome** button.
+3. The application checks whether the input reads the same forward and backward.
+4. The verification result is displayed to the user.
+
+## Future Improvements
+
+- Add support for ignoring punctuation, spaces, and capitalization.
+- Add real-time palindrome verification.
+- Highlight matching and non-matching characters.
+- Add a history of previously checked words.
+- Improve accessibility and mobile responsiveness.
